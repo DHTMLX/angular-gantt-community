@@ -1,0 +1,13 @@
+{
+  "dest": "dist",
+  "lib": {
+    "entryFile": "src/public-api.mit.ts"
+  },
+  "assets": [
+    "angular-gantt.css"
+  ],
+  "allowedNonPeerDependencies": [
+    "dhtmlx-gantt",
+    "lodash-es"
+  ]
+}

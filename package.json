@@ -1,0 +1,68 @@
+{
+  "name": "@dhtmlx/angular-gantt-community",
+  "version": "10.1.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DHTMLX/angular-gantt-community.git"
+  },
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/fesm2022/dhtmlx-angular-gantt-community.mjs",
+  "types": "dist/index.d.ts",
+  "module": "dist/fesm2022/dhtmlx-angular-gantt-community.mjs",
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/fesm2022/dhtmlx-angular-gantt-community.mjs"
+    },
+    "./angular-gantt.css": "./angular-gantt.css",
+    "./dist/angular-gantt.css": "./dist/angular-gantt.css",
+    "./package.json": {
+      "default": "./package.json"
+    }
+  },
+  "files": [
+    "dist/fesm2022",
+    "dist/**/*.d.ts",
+    "dist/angular-gantt.css",
+    "angular-gantt.css",
+    "LICENSE.md"
+  ],
+  "peerDependencies": {
+    "@angular/core": ">=19.0.0 <22.0.0",
+    "@angular/common": ">=19.0.0 <22.0.0",
+    "rxjs": ">=6.0.0"
+  },
+  "dependencies": {
+    "dhtmlx-gantt": "10.1.2",
+    "lodash-es": "^4.17.21",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@angular/common": "^19.2.0",
+    "@angular/core": "^19.2.0",
+    "@angular/compiler": "^19.2.0",
+    "@angular/compiler-cli": "^19.2.0",
+    "@angular/platform-browser": "^19.2.0",
+    "ng-packagr": "^19.2.0",
+    "rxjs": "^7.8.1",
+    "zone.js": "~0.15.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.4.6",
+    "vitest": "^5.1.2",
+    "jsdom": "^25.0.1",
+    "eslint": "^9.17.0",
+    "@typescript-eslint/parser": "^8.8.0"
+  },
+  "scripts": {
+    "lint": "eslint src test demo",
+    "test": "vitest run",
+    "build": "ng-packagr -p ng-package.json -c tsconfig.json",
+    "typecheck": "tsc -p tsconfig.consumer.json",
+    "build:demo": "vite build demo --base ./",
+    "start": "vite demo"
+  }
+}
